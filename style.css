@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&display=swap'); /* Importa a fonte Oswald do Google Fonts */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    /* Paleta de cores "Futebol" */
+    --grass-green: #2a9d8f;      /* Verde do gramado */
+    --gold-accent: #e9c46a;      /* Dourado para destaques (troféu) */
+    --text-color: #f4f4f4;       /* Branco para texto principal */
+    --bg-color: #1a1a1a;         /* Fundo escuro, quase preto */
+    --card-bg: #2c2c2c;          /* Fundo para os cards e inputs */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    /* Efeito de holofote de estádio */
+    background: radial-gradient(ellipse at center, #2c2c2c 0%, #1a1a1a 70%);
+    color: var(--text-color); /* Define a cor do texto padrão usando uma variável */
+    font-family: "Oswald", sans-serif; /* Define a família da fonte */
+}
+
+header {
+    /* O header não é mais necessário visualmente */
+    display: none;
+}
+
+/* Nova área de busca */
+.search-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    margin-bottom: 2rem; /* Espaço antes dos resultados aparecerem */
+    position: relative; /* Necessário para o posicionamento do botão */
+}
+
+.search-area h1 {
+    font-size: 3rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 700; /* Peso da fonte (médio) */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    text-transform: uppercase; /* Deixa o texto em maiúsculas */
+    color: var(--gold-accent); /* Cor dourada para o título */
+}
+/* Ajuste no seletor para o input dentro da nova área */
+.search-area input {
+    padding: 1rem 1.5rem; /* Mais espaçamento interno */
+    padding-right: 4rem; /* Espaço para o botão de busca */
+    border-radius: 50px; /* Bordas totalmente arredondadas */
+    border: 1px solid #444; /* Define a borda */
+    background: var(--card-bg); /* Cor de fundo */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Tamanho da fonte */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 100%;
+    max-width: 45rem; /* Largura máxima do input */
+    color: var(--text-color); /* Cor do texto digitado */
+    height: 60px; /* Altura fixa */
+}
+
+.search-area input::placeholder {
+    font-size: 1.2rem; /* Tamanho da fonte do placeholder */
+    font-weight: 400; /* Peso da fonte do placeholder */
+    color: #888; /* Cor do texto do placeholder */
+}
+
+.search-area input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--grass-green); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--grass-green); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+#botao-busca {
+    position: absolute; /* Posicionamento absoluto dentro da search-area */
+    right: calc(50% - 22.5rem + 5px); /* Alinha o botão dentro da barra de busca */
+    top: calc(3rem + 2rem + 5px); /* Alinha verticalmente com a barra de busca */
+    height: 50px; /* Altura do botão */
+    width: 50px; /* Largura do botão */
+    border-radius: 50%; /* Botão circular */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 700; /* Peso da fonte */
+    font-size: 0; /* Esconde o texto "Buscar" */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Transição suave para cor de fundo e cor do texto */
+    background-color: var(--grass-green); /* Cor de fundo verde */
+    /* Adicionando um ícone de busca com CSS */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23f4f4f4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' class='feather feather-search'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#botao-busca:hover {
+    background-color: var(--gold-accent); /* Muda a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Muda a cor do texto ao passar o mouse */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Efeito de clique (diminui o tamanho) */
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza verticalmente por padrão */
+    align-items: center;
+    min-height: calc(100vh - 65px); /* Altura mínima para preencher a tela (descontando o footer) */
+    padding: 2rem 1rem;
+    transition: justify-content 0.5s ease; /* Anima a mudança de alinhamento */
+}
+
+/* Quando houver resultados, alinha a busca no topo */
+main.has-results {
+    justify-content: flex-start;
+}
+
+.card-container {
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+}
+
+article {
+    background: var(--card-bg); /* Fundo do card */
+    display: flex; /* Habilita o flexbox para alinhar emblema e info */
+    align-items: center; /* Centraliza os itens verticalmente */
+    gap: 1.5rem; /* Espaço entre o emblema e as informações */
+    border-radius: 8px; /* Bordas arredondadas */
+    border: 1px solid #3a3a3a; /* Borda sutil */
+    padding: 1.5rem; /* Espaçamento interno */
+    margin-bottom: 1.25rem; /* Margem inferior */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5); /* Sombra mais pronunciada */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Transição suave */
+}
+
+.card-emblema {
+    flex-shrink: 0; /* Impede que o container do emblema encolha */
+    width: 80px; /* Largura fixa para o container do emblema */
+    height: 80px; /* Altura fixa para o container do emblema */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-emblema img {
+    max-width: 100%; /* Garante que a imagem não ultrapasse o container */
+    max-height: 100%; /* Garante que a imagem não ultrapasse o container */
+}
+
+article:hover {
+    transform: translateY(-5px) scale(1.01); /* Levanta e aumenta o card */
+    cursor: pointer; /* Muda o cursor para uma mão */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 700; /* Peso da fonte */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--gold-accent); /* Cor do título do time */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.75rem; /* Margem inferior */
+    color: #ccc; /* Cor do texto um pouco mais suave */
+}
+
+article p strong {
+    color: var(--text-color); /* Cor do texto em negrito */
+    font-weight: 500; /* Peso da fonte */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.footer {
+    width: 100%; /* Largura total */
+    color: #888; /* Cor do texto */
+    background-color: var(--bg-color); /* Cor de fundo */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 1px solid #3c4043; /* Borda superior */
+    font-size: 0.8rem; /* Tamanho da fonte */
+    margin-top: 3rem; /* Adiciona espaço entre os cards e o rodapé */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--text-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--grass-green); /* Muda a cor do link ao passar o mouse */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    .search-area input { /* Estilos para o input em telas menores */
+        width: 90vw; /* Largura baseada na largura da viewport */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    #botao-busca {
+        /* Ajusta a posição do botão em telas menores */
+        right: calc(5% + 5px);
+        top: calc(3rem + 2rem + 5px);
+    }
+
+    main { /* Estilos para o main em telas menores */
+        min-height: calc(100vh - 150px); /* Ajusta altura para o header em coluna */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+@media (max-width: 480px) {
+    .search-area h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 2rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    .search-area input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    .search-area input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+    
+    #botao-busca {
+        top: calc(2rem + 2rem + 5px);
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+
+    button { /* Estilos para o botão em telas muito pequenas */
+        margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}

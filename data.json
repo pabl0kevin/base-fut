@@ -1,0 +1,373 @@
+[
+  {
+    "nome": "Corinthians",
+    "descricao": "Sport Club Corinthians Paulista é um clube poliesportivo brasileiro da cidade de São Paulo.",
+    "ano": 1910,
+    "link": "https://www.corinthians.com.br/",
+    "emblema": "https://logodetimes.com/times/corinthians/logo-corinthians-4096.png"
+  },
+  {
+    "nome": "Palmeiras",
+    "descricao": "Sociedade Esportiva Palmeiras é um clube poliesportivo brasileiro da cidade de São Paulo.",
+    "ano": 1914,
+    "link": "https://www.palmeiras.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg"
+  },
+  {
+    "nome": "São Paulo",
+    "descricao": "São Paulo Futebol Clube é um clube poliesportivo brasileiro da cidade de São Paulo.",
+    "ano": 1930,
+    "link": "https://www.saopaulofc.net/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sao_Paulo_FC_logo.svg"
+  },
+  {
+    "nome": "Flamengo",
+    "descricao": "O Clube de Regatas do Flamengo é uma agremiação poliesportiva brasileira com sede na cidade do Rio de Janeiro.",
+    "ano": 1895,
+    "link": "https://www.flamengo.com.br/",
+    "emblema": "https://logodetimes.com/times/flamengo/logo-flamengo-4096.png"
+  },
+  {
+    "nome": "Vasco da Gama",
+    "descricao": "O Club de Regatas Vasco da Gama é uma entidade sócio-poliesportiva brasileira com sede na cidade do Rio de Janeiro.",
+    "ano": 1898,
+    "link": "https://vasco.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Vasco-da-gama-logo.svg"
+  },
+  {
+    "nome": "Grêmio",
+    "descricao": "Grêmio Foot-Ball Porto Alegrense é um clube de futebol brasileiro da cidade de Porto Alegre, no Rio Grande do Sul.",
+    "ano": 1903,
+    "link": "https://gremio.net/",
+    "emblema": "https://logodetimes.com/times/gremio/logo-gremio-4096.png"
+  },
+  {
+    "nome": "Santos",
+    "descricao": "Santos Futebol Clube é um clube poliesportivo brasileiro, com sede em Santos, São Paulo.",
+    "ano": 1912,
+    "link": "https://www.santosfc.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/3/35/Santos_logo.svg"
+  },
+  {
+    "nome": "Cruzeiro",
+    "descricao": "Cruzeiro Esporte Clube é uma associação polidesportiva brasileira, com sede em Belo Horizonte, Minas Gerais.",
+    "ano": 1921,
+    "link": "https://cruzeiro.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cruzeiro_Esporte_Clube_logo.svg"
+  },
+  {
+    "nome": "Atlético Mineiro",
+    "descricao": "Clube Atlético Mineiro é um clube de futebol brasileiro sediado em Belo Horizonte, Minas Gerais.",
+    "ano": 1908,
+    "link": "https://atletico.com.br/",
+    "emblema": "https://logodetimes.com/times/atletico-mineiro/logo-atletico-mineiro-4096.png"
+  },
+  {
+    "nome": "Internacional",
+    "descricao": "Sport Club Internacional é um clube multiesportivo brasileiro com sede em Porto Alegre, Rio Grande do Sul.",
+    "ano": 1909,
+    "link": "https://internacional.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Escudo_do_Sport_Club_Internacional.svg"
+  },
+  {
+    "nome": "Fluminense",
+    "descricao": "Fluminense Football Club é uma agremiação poliesportiva e cultural com sede na cidade do Rio de Janeiro.",
+    "ano": 1902,
+    "link": "https://www.fluminense.com.br/",
+    "emblema": "https://logodetimes.com/times/fluminense/logo-fluminense-4096.png"
+  },
+  {
+    "nome": "Botafogo",
+    "descricao": "Botafogo de Futebol e Regatas é um clube poliesportivo brasileiro, com sede no bairro de mesmo nome, no Rio de Janeiro.",
+    "ano": 1904,
+    "link": "https://www.botafogo.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg"
+  },
+  {
+    "nome": "Athletico Paranaense",
+    "descricao": "Club Athletico Paranaense é um clube de futebol brasileiro, da cidade de Curitiba, capital do estado do Paraná.",
+    "ano": 1924,
+    "link": "https://www.athletico.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Athletico_PR_logo.svg"
+  },
+  {
+    "nome": "Sport Recife",
+    "descricao": "Sport Club do Recife é um clube brasileiro de desportos, situado na cidade do Recife, estado de Pernambuco.",
+    "ano": 1905,
+    "link": "https://sportrecife.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/7/7c/Escudo_do_Sport_Club_do_Recife.svg"
+  },
+  {
+    "nome": "Ceará",
+    "descricao": "Ceará Sporting Club é um clube poliesportivo brasileiro, com sede em Fortaleza, no estado do Ceará.",
+    "ano": 1914,
+    "link": "https://cearasc.com/",
+    "emblema": "https://logodetimes.com/times/ceara/logo-ceara-4096.png"
+  },
+  {
+    "nome": "Goiás",
+    "descricao": "Goiás Esporte Clube é um clube poliesportivo brasileiro, sediado na cidade de Goiânia, no estado de Goiás.",
+    "ano": 1943,
+    "link": "https://www.goiasec.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Goi%C3%A1s_Esporte_Clube_logo.svg"
+  },
+  {
+    "nome": "Remo",
+    "descricao": "Clube do Remo, mais conhecido como Remo, é um clube poliesportivo brasileiro da cidade de Belém, Pará.",
+    "ano": 1905,
+    "link": "https://www.clubedoremo.com.br/",
+    "emblema": "https://logodetimes.com/times/clube-do-remo/logo-clube-do-remo-4096.png"
+  },
+  {
+    "nome": "Paysandu",
+    "descricao": "Paysandu Sport Club, conhecido como Paysandu, é um clube de futebol brasileiro da cidade de Belém, Pará.",
+    "ano": 1914,
+    "link": "https://www.paysandu.com.br/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/4/4d/Paysandu_Sport_Club_logo.svg"
+  },
+  {
+    "nome": "Santa Cruz",
+    "descricao": "Santa Cruz Futebol Clube é um clube multiesportivo brasileiro da cidade do Recife, em Pernambuco.",
+    "ano": 1914,
+    "link": "https://www.santacruzpe.com.br/",
+    "emblema": "https://logodetimes.com/times/santa-cruz/logo-santa-cruz-4096.png"
+  },
+  {
+    "nome": "Real Madrid",
+    "descricao": "Real Madrid Club de Fútbol, mais conhecido como Real Madrid, é um clube polidesportivo espanhol, com sede em Madrid.",
+    "ano": 1902,
+    "link": "https://www.realmadrid.com/",
+    "emblema": "https://logodetimes.com/times/real-madrid/logo-real-madrid-4096.png"
+  },
+  {
+    "nome": "Barcelona",
+    "descricao": "Futbol Club Barcelona, também conhecido como Barcelona e popularmente como Barça, é um clube de futebol profissional, com sede em Barcelona, Catalunha.",
+    "ano": 1899,
+    "link": "https://www.fcbarcelona.com/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/4/43/FCBarcelona.svg"
+  },
+  {
+    "nome": "Manchester United",
+    "descricao": "Manchester United Football Club é um clube de futebol profissional inglês sediado em Old Trafford, Greater Manchester.",
+    "ano": 1878,
+    "link": "https://www.manutd.com/",
+    "emblema": "https://logodetimes.com/times/manchester-united/logo-manchester-united-4096.png"
+  },
+  {
+    "nome": "Liverpool",
+    "descricao": "Liverpool Football Club é um clube de futebol profissional com sede em Liverpool, Inglaterra.",
+    "ano": 1892,
+    "link": "https://www.liverpoolfc.com/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/0/02/Liverpool_FC.svg"
+  },
+  {
+    "nome": "Bayern de Munique",
+    "descricao": "Fußball-Club Bayern München e. V., comumente conhecido como Bayern de Munique, é um clube desportivo alemão sediado em Munique, Baviera.",
+    "ano": 1900,
+    "link": "https://fcbayern.com/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg"
+  },
+  {
+    "nome": "Juventus",
+    "descricao": "Juventus Football Club, coloquialmente conhecida como Juventus e Juve, é um clube de futebol profissional italiano sediado em Turim, Piemonte.",
+    "ano": 1897,
+    "link": "https://www.juventus.com/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/5/51/Juventus_FC_2017_logo.svg"
+  },
+  {
+    "nome": "Boca Juniors",
+    "descricao": "Club Atlético Boca Juniors é um clube de futebol argentino, sediado no bairro de La Boca, em Buenos Aires.",
+    "ano": 1905,
+    "link": "https://www.bocajuniors.com.ar/",
+    "emblema": "https://logodetimes.com/times/boca-juniors/logo-boca-juniors-4096.png"
+  },
+  {
+    "nome": "River Plate",
+    "descricao": "Club Atlético River Plate, simplesmente conhecido como River Plate, é um clube de futebol profissional argentino sediado em Buenos Aires.",
+    "ano": 1901,
+    "link": "https://www.cariverplate.com.ar/",
+    "emblema": "https://logodetimes.com/times/river-plate/logo-river-plate-4096.png"
+  },
+  {
+    "nome": "Peñarol",
+    "descricao": "Club Atlético Peñarol é um clube de futebol uruguaio sediado em Montevidéu.",
+    "ano": 1891,
+    "link": "https://www.peñarol.org/",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/f/f3/Club_Atl%C3%A9tico_Pe%C3%B1arol_logo.svg"
+  },
+  {
+    "nome": "Ajax",
+    "descricao": "Gigante holandês conhecido por seu sistema de academia de jovens e o futebol total, tetracampeão da Liga dos Campeões.",
+    "ano": "1900",
+    "link": "https://www.ajax.nl",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/2/22/Ajax_Amsterdam_logo.svg"
+  },
+  {
+    "nome": "AC Milan",
+    "descricao": "Um dos clubes mais vitoriosos da Itália e da Europa, com sete títulos da Liga dos Campeões. Conhecido como 'Rossoneri'.",
+    "ano": "1899",
+    "link": "https://www.acmilan.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg"
+  },
+  {
+    "nome": "Arsenal FC",
+    "descricao": "Clube londrino famoso por seu período de 'Invencíveis' e por ter a maior sequência invicta da história da Premier League.",
+    "ano": "1886",
+    "link": "https://www.arsenal.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg"
+  },
+  {
+    "nome": "Paris Saint-Germain",
+    "descricao": "O principal clube da França na era moderna, dominando a Ligue 1 e buscando consistentemente a glória europeia.",
+    "ano": "1970",
+    "link": "https://en.psg.fr",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Paris_Saint-Germain_F.C..svg/1200px-Paris_Saint-Germain_F.C..svg.png"
+  },
+  {
+    "nome": "Borussia Dortmund",
+    "descricao": "Um dos maiores clubes da Alemanha, conhecido por sua fervorosa torcida (Muro Amarelo) e por desenvolver jovens talentos.",
+    "ano": "1909",
+    "link": "https://www.bvb.de",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg"
+  },
+  {
+    "nome": "Chelsea FC",
+    "descricao": "Gigante de Londres que viveu sua era mais vitoriosa após 2003, conquistando múltiplos títulos da Premier League e a Liga dos Campeões.",
+    "ano": "1905",
+    "link": "https://www.chelseafc.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Chelsea_FC.svg/1200px-Chelsea_FC.svg.png"
+  },
+  {
+    "nome": "FC Porto",
+    "descricao": "Um dos 'Três Grandes' de Portugal, com sucesso consistente em nível doméstico e duas Ligas dos Campeões.",
+    "ano": "1893",
+    "link": "https://www.fcporto.pt",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/b/b5/FC_Porto_emblema.png"
+  },
+  {
+    "nome": "SL Benfica",
+    "descricao": "O clube português com o maior número de adeptos e títulos nacionais, bicampeão da Taça dos Clubes Campeões Europeus.",
+    "ano": "1904",
+    "link": "https://www.slbenfica.pt",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/thumb/a/a2/Benfica_-_Logo.png/800px-Benfica_-_Logo.png"
+  },
+  {
+    "nome": "Atlético de Madrid",
+    "descricao": "Tradicional força espanhola e rival do Real Madrid, conhecido por sua garra e tática defensiva sob o comando de Simeone.",
+    "ano": "1903",
+    "link": "https://www.atleticodemadrid.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/d/d3/Clube_Atl%C3%A9tico_de_Madrid.png"
+  },
+  {
+    "nome": "Celtic FC",
+    "descricao": "Um dos gigantes de Glasgow e lenda escocesa, famoso por ser o primeiro clube britânico a vencer a Taça dos Clubes Campeões Europeus em 1967.",
+    "ano": "1887",
+    "link": "https://www.celticfc.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/b/be/Celtic_FC.svg/1200px-Celtic_FC.svg.png"
+  },
+  {
+    "nome": "Rangers FC",
+    "descricao": "O clube com mais títulos de liga no mundo, rival histórico do Celtic no \"Old Firm\" de Glasgow, Escócia.",
+    "ano": "1872",
+    "link": "https://www.rangers.co.uk",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Rangers_FC.svg/1200px-Rangers_FC.svg.png"
+  },
+  {
+    "nome": "Olympique de Marseille",
+    "descricao": "O único clube francês a ter conquistado a Liga dos Campeões da UEFA. Possui uma das torcidas mais apaixonadas da França.",
+    "ano": "1899",
+    "link": "https://www.om.fr",
+    "emblema": "https://upload.wikimedia.org/wikipedia/pt/thumb/b/b7/Olympique_Marseille_logo.svg/1200px-Olympique_Marseille_logo.svg.png"
+  },
+  {
+    "nome": "AS Roma",
+    "descricao": "Clube tradicional da capital italiana, conhecido por sua paixão e por ter revelado lendas como Francesco Totti.",
+    "ano": "1927",
+    "link": "https://www.asroma.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_logo_%282017%29.svg"
+  },
+  {
+    "nome": "FC Schalke 04",
+    "descricao": "Grande clube alemão sediado em Gelsenkirchen, conhecido por sua intensa rivalidade com o Borussia Dortmund (Revierderby).",
+    "ano": "1904",
+    "link": "https://schalke04.de",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/6/69/FC_Schalke_04_Logo.svg"
+  },
+  {
+    "nome": "Feyenoord",
+    "descricao": "Um dos \"Três Grandes\" do futebol holandês, sediado em Roterdã e vencedor da Taça dos Clubes Campeões Europeus de 1970.",
+    "ano": "1908",
+    "link": "https://www.feyenoord.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Feyenoord_logo.svg/1200px-Feyenoord_logo.svg.png"
+  },
+  {
+    "nome": "Estudiantes de La Plata",
+    "descricao": "Tradicional clube argentino, famoso por suas quatro conquistas da Copa Libertadores, incluindo um tricampeonato no final dos anos 60.",
+    "ano": "1905",
+    "link": "https://www.estudiantesdelaplata.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/7/77/Estudiantes_de_La_Plata_logo.svg"
+  },
+  {
+    "nome": "Club América",
+    "descricao": "O time mais vitorioso do México em termos de títulos nacionais e recordista em títulos da Concacaf Champions Cup/League.",
+    "ano": "1916",
+    "link": "https://www.clubamerica.com.mx",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/1/13/Club_Am%C3%A9rica_logo.svg"
+  },
+  {
+    "nome": "Club Nacional de Football",
+    "descricao": "Um dos 'Gigantes do Uruguai', tricampeão da Copa Libertadores e da Copa Intercontinental, com intensa rivalidade local.",
+    "ano": "1899",
+    "link": "https://wwwnacional.uy",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Escudo_nacional_de_football.png"
+  },
+  {
+    "nome": "Al Ahly SC",
+    "descricao": "O clube mais condecorado da África, sediado no Egito, detentor do recorde de títulos da Liga dos Campeões da CAF.",
+    "ano": "1907",
+    "link": "https://www.alahlyegypt.com",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Al_Ahly_SC_logo.svg/1200px-Al_Ahly_SC_logo.svg.png"
+  },
+  {
+    "nome": "Galatasaray SK",
+    "descricao": "Um dos \"Três Grandes\" da Turquia, único clube turco a vencer um título europeu (Copa da UEFA e Supercopa da UEFA em 2000).",
+    "ano": "1905",
+    "link": "https://www.galatasaray.org",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Galatasaray_S.K._logo.png"
+  },
+  {
+    "nome": "Dinamo Zagreb",
+    "descricao": "O clube dominante do futebol croata desde a independência, famoso por sua forte academia de formação de jogadores.",
+    "ano": "1945",
+    "link": "https://www.gnkdinamo.hr",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Dinamozagreb.svg/1200px-Dinamozagreb.svg.png"
+  },
+  {
+    "nome": "Zenit São Petersburgo",
+    "descricao": "O principal clube russo da era moderna, com múltiplas conquistas de liga e uma Copa da UEFA.",
+    "ano": "1925",
+    "link": "https://fc-zenit.ru",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/4/43/FC_Zenit_Saint_Petersburg_logo_2017.svg/1200px-FC_Zenit_Saint_Petersburg_logo_2017.svg.png"
+  },
+  {
+    "nome": "Colo-Colo",
+    "descricao": "O clube mais popular e vitorioso do Chile, sendo o único clube chileno a ter conquistado a Copa Libertadores (1991).",
+    "ano": "1925",
+    "link": "https://www.colocolo.cl",
+    "emblema": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Colo-Colo_logo.svg/1200px-Colo-Colo_logo.svg.png"
+  },
+  {
+    "nome": "Club Brugge KV",
+    "descricao": "Um dos principais clubes da Bélgica, frequentemente competindo na fase de grupos da Liga dos Campeões da UEFA.",
+    "ano": "1891",
+    "link": "https://www.clubbrugge.be",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Club_Brugge_logo.svg/1200px-Club_Brugge_logo.svg.png"
+  },
+  {
+    "nome": "Urawa Red Diamonds",
+    "descricao": "Poderoso clube japonês da J-League e bicampeão da Liga dos Campeões da AFC, sediado em Saitama.",
+    "ano": "1950",
+    "link": "https://www.urawa-reds.co.jp",
+    "emblema": "https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Urawa_Red_Diamonds_logo.svg/1200px-Urawa_Red_Diamonds_logo.svg.png"
+  }
+]
